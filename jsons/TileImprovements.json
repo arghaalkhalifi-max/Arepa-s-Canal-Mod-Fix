@@ -1,6 +1,7 @@
 [
 	{
 		"name": "Dirt Canal Construction Site",
+		"production": "1",
 		"terrainsCanBeBuiltOn": ["Plains","Grassland","Desert","Tundra", "Snow"],
 		"uniques": [
 			"Turn this tile into a [Coast] tile","Turn this tile into a [Dirt Canal] tile",
@@ -10,6 +11,7 @@
 	},
 	{
 		"name": "Concrete Canal Construction Site",
+		"production": "1",
 		"terrainsCanBeBuiltOn": ["Hill","Plains","Grassland","Desert","Tundra","Snow","Dirt Canal"],
 		"uniques": [
 			"Turn this tile into a [Coast] tile",
